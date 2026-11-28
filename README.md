@@ -9,7 +9,7 @@
   <a href="https://x.com/_franle">
     <img src="https://img.shields.io/badge/X_%2F_Twitter-0a0a0a?style=for-the-badge&logo=x&logoColor=00BFFF&labelColor=0a0a0a&color=0a0a0a" />
   </a>
-  <a href="https://seclesolutions.com">
+  <a href="https://secle.dev">
     <img src="https://img.shields.io/badge/Secle-0a0a0a?style=for-the-badge&logo=shield&logoColor=00BFFF&labelColor=0a0a0a&color=0a0a0a" />
   </a>
   <a href="https://secle.info">
