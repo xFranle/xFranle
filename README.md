@@ -31,7 +31,7 @@
 ║  Focus    →  AI-Driven Security · Web3 · DevSecOps · GRC                          ║
 ║  Building →  AI tools for contextual code analysis & risk inference (LLMs + HITL) ║
 ║  Stack    →  Python · Rust · Solidity                                             ║
-║  Company  →  secle.dev                                                  ║
+║  Company  →  secle.dev                                                            ║
 ╚═══════════════════════════════════════════════════════════════════════════════════╝
 ```
 
